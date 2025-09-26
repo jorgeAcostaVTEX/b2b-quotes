@@ -1,0 +1,14 @@
+[
+  {
+    "id": "store/b2b-quotes.quote-locking.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-locking.message"
+  },
+  {
+    "id": "store/b2b-quotes.quote-locking.return-to-checkout"
+  },
+  {
+    "id": "store/b2b-quotes.quote-locking.clear-cart"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "admin.app.b2b-quotes": {
+    "around": [
+      "layout"
+    ],
+    "render": "client"
+  },
+  "admin.app.b2b-quotes.settings": {
+    "component": "AppSettings",
+    "render": "client"
+  },
+  "layout": {
+    "component": "B2BQuotesAdminLayout",
+    "render": "client"
+  }
+}

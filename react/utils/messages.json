@@ -1,0 +1,215 @@
+[
+  {
+    "id": "store/b2b-quotes.quote-details.update-success"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.update-error"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.use-quote"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.use-error"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.title"
+  },
+  {
+    "id": "store/b2b-quotes.back"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.subtotal.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.expiration.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.status.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.image.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.refId.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.name.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.price.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.quantity.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.items.total.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.add-note.label"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.percentage-discount.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.quoted-subtotal.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.original-subtotal.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.quote-price.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.original-price.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.expiration-date-change.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.products.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.update-history.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.notes-after-created.helpText"
+  },
+  {
+    "id": "store/b2b-quotes.create.title"
+  },
+  {
+    "id": "store/b2b-quotes.create.success"
+  },
+  {
+    "id": "store/b2b-quotes.create.error"
+  },
+  {
+    "id": "store/b2b-quotes.create.required"
+  },
+  {
+    "id": "store/b2b-quotes.create.placeholder.quotationName"
+  },
+  {
+    "id": "store/b2b-quotes.create.nameLabel"
+  },
+  {
+    "id": "store/b2b-quotes.create.empty-state-label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.details.label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.referenceName.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.subtotal.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.creatorEmail.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.creationDate.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.expirationDate.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.status.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.lastUpdate.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.organization.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.costCenter.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.orgAndCostCenter.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.searchOrganization.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.searchCostCenter.title"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.filters.any"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.filters.is"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.empty-state-label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.showRows"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.of"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.search.placeholder"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.toggleFields.label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.toggleFields.showAllLabel"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.toggleFields.hideAllLabel"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.newLine.label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.clearFilters.label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.statusFilter.label"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.filters.all"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.filters.none"
+  },
+  {
+    "id": "store/b2b-quotes.quotes-table.filters.includes"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.ready"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.placed"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.declined"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.expired"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.pending"
+  },
+  {
+    "id": "store/b2b-quotes.quote-status.revised"
+  },
+  {
+    "id": "admin/b2b-quotes.settings.title"
+  },
+  {
+    "id": "admin/b2b-quotes.settings.saveSettings.failure"
+  },
+  {
+    "id": "admin/b2b-quotes.settings.saveSettings.success"
+  },
+  {
+    "id": "admin/b2b-quotes.settings.cartLifeSpan.label"
+  },
+  {
+    "id": "admin/b2b-quotes.settings.saveSettings.buttonText"
+  }
+]

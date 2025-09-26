@@ -1,0 +1,14 @@
+[
+  {
+    "id": "store/b2b-quotes.quotes-table.title"
+  },
+  {
+    "id": "store/b2b-quotes.back"
+  },
+  {
+    "id": "store/b2b-quotes.error.notPermitted"
+  },
+  {
+    "id": "store/b2b-quotes.error.notAuthenticated"
+  }
+]

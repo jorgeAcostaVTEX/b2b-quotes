@@ -1,0 +1,20 @@
+[
+  {
+    "id": "store/b2b-quotes.quote-details.decline"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.use-quote"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.apply-discount.title"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.apply-discount.maxDiscount-text"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.expiration-date-change.title"
+  },
+  {
+    "id": "store/b2b-quotes.create.characterLeft"
+  }
+]

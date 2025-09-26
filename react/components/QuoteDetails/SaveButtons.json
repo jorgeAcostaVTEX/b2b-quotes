@@ -1,0 +1,14 @@
+[
+  {
+    "id": "store/b2b-quotes.create.button.save-for-later"
+  },
+  {
+    "id": "store/b2b-quotes.create.button.request-quote"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.save"
+  },
+  {
+    "id": "store/b2b-quotes.quote-details.submit-to-sales-rep"
+  }
+]

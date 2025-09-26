@@ -1,0 +1,8 @@
+[
+  {
+    "id": "store/b2b-quotes.error.notAuthenticated"
+  },
+  {
+    "id": "store/b2b-quotes.error.notPermitted"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "admin.app.b2b-quotes": {
+    "path": "/admin/app/b2b-quotes/*"
+  },
+  "admin.app.b2b-quotes.settings": {
+    "path": "/admin/app/b2b-quotes/settings"
+  }
+}
